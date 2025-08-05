@@ -1,0 +1,55 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: start;
+    color: white;
+    margin-top: 10px;
+    font-weight: bold;
+}
+.search{
+    justify-content: center;
+    display: flex;
+    margin-left: 90px;
+    margin-top: 10px;
+}
+.search-icon {
+  position: absolute;
+  margin-left: 190px;
+  color: #555;
+  pointer-events: none;
+}
+
+nav {
+    background-color: cadetblue;
+    padding: 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: end;
+    list-style: none;
+    gap: 20px;
+
+}
+
+li:hover {
+    color: purple;
+    cursor: pointer;
+}
+
+img {
+    border-radius: 8px;
+    margin-bottom: 10px;
+    margin-top: 10px;
+    width: 35%;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 10px;
+
+}
