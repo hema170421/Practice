@@ -1,4 +1,5 @@
 // import './App.css'
+import React, { useState } from 'react'
 import ClassState from './ClassState'
 import List from './List'
 import Example from './example'
@@ -23,9 +24,12 @@ import { UserProvider } from './components/context/UseContext'
 import ContextA from './components/context/ContextA'
 import Networkcalls from './components/http request/NetworkCalls'
 import Ref from './components/Ref'
+import Useeff from './components/Hooks/Useeff'
+import Usesta from './components/Hooks/Usesta'
 
 
 function App() {
+  let [show, update] = useState(false)
   return (
     <>
       <div>
@@ -48,7 +52,16 @@ function App() {
         {/* <FinalRen render={(count,handler)=> <Counter count={count} handler={handler}/>}/> */}
         {/* <CounterComp/> */}
         {/* <Networkcalls/> */}
-        <Ref/>
+        {/* <Ref/> */}
+
+        {/* <button onClick={() => {
+        update(
+          show == false ? true : false
+        )
+      }}>Show</button>
+       
+        {show == true &&  <Useeff/>}  */}
+        <Usesta/>
 
       </div>
     </>

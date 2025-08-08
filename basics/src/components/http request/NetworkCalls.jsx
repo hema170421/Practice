@@ -46,8 +46,6 @@ const Networkcalls = () => {
          {name} <br />
          {phone} <br /><br />
 
-
-
     <button onClick={Handler}> click here for data </button>    
 
    {
